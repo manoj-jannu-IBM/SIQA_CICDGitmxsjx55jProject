@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">interface</value>
+  <value name="node_subtype">unknown</value>
+  <value name="node_nsName">project.siqa_cicdgitmxsjx55j.documenttypes</value>
+  <value name="node_pkg">SIQA_CICDGitmxsjx55jProject</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">    <value name="createdBy">Gen-SIQA-Test@ibm.com</value>
+    <value name="modifiedBy">Gen-SIQA-Test@ibm.com</value>
+    <value name="createdDate">2026-12-18T05:32:28.337079700Z</value>
+    <value name="lastModifiedDate">2026-12-18T05:32:28.337079700Z</value>
+  </record>
+  <value name="is_public">false</value>
+</Values>
